@@ -1,0 +1,79 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.68in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{linkblue}{HTML}{145782}
+\hypersetup{colorlinks=true,urlcolor=linkblue,pdftitle={Reza Shamji CV},pdfauthor={Reza Shamji}}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.3em,itemsep=1pt,topsep=2pt,parsep=0pt}
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{7pt}\noindent\textcolor{linkblue}{\large\bfseries #1}%
+  \par\nobreak\vspace{1pt}\hrule\nobreak\vspace{3pt}}
+\newcommand{\role}[3]{\textbf{#1}\hfill\textit{#2}\par\textit{#3}\par}
+
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries Reza Shamji}\par
+  \href{mailto:rezamshamji@gmail.com}{rezamshamji@gmail.com}
+  \enspace\textbar\enspace \href{https://rezashamji.github.io/}{rezashamji.github.io}
+  \enspace\textbar\enspace \href{https://github.com/rezashamji}{GitHub}
+  \enspace\textbar\enspace \href{https://www.linkedin.com/in/rezashamji/}{LinkedIn}
+\end{center}
+
+\textbf{Research interests:} Verifiable reasoning in language models, learning dynamics, and mathematical accounts of agency, free will, and consciousness.
+
+\cvsection{Research Experience}
+\role{Biomedical Informatics Research Associate}{2025 -- Present}{Zitnik Lab, Harvard Medical School}
+\begin{itemize}
+  \item Study when external evidence helps language models reason reliably and how to make the evidence behind clinical answers easier to verify.
+  \item Built a hybrid SQLite FTS5/FAISS datastore with API and CLI access for user collections, and a weekly refresh pipeline for European public-health dataset metadata.
+  \item Co-led an October 2026 \href{https://www.linkedin.com/posts/rezashamji_aiforscience-aiagents-activity-7515142537779802112-BtGc}{ToolUniverse workshop} for 55 clinicians, faculty, and researchers at Harvard Medical School. Contributed \href{https://github.com/mims-harvard/CUREBench/pull/16}{GPT-OSS-20B integration} to the CURE-Bench starter kit.
+\end{itemize}
+
+\role{Machine Learning Research Engineer Intern}{Jun -- Sept 2025}{Kempner Institute, Harvard University}
+\begin{itemize}
+  \item Built end-to-end visual question answering benchmarks across six datasets, including ChartQA, MathVista, and DocVQA. Integrated Qwen3-8B into cross-attention experiments and ran H100 training and evaluation with FSDP, DDP, and Slurm.
+\end{itemize}
+
+\cvsection{Preprints \& Manuscripts}
+\textbf{\href{https://arxiv.org/abs/2509.23426}{ToolUniverse: An open platform for democratizing AI scientists}.}
+Co-author; arXiv preprint, 2025 (revised 2026). Platform for 2,700+ scientific tools; 1.1M+ downloads across 131 countries as of Oct 2026.
+
+\textbf{\href{https://openreview.net/forum?id=xbc2l4NCzE}{Understanding the Design Space and Cross-Modality Transfer for Vision-Language Models}.}
+Co-author; manuscript. Compared tokenization, fusion, and layer freezing across 50+ model configurations.
+
+\cvsection{Selected Projects}
+\textbf{\href{https://github.com/rezashamji/find_pics}{Find Pics} (in development).}
+On-device iPhone prototype for natural-language photo search and album creation, with a sampling-based estimate of how many matches the search found.
+
+\textbf{\href{https://github.com/rezashamji/jax-chainenv-benchmarks}{ChainEnv RL Benchmarks}.}
+JAX benchmark comparing PPO, PQN, DDPG, and SAC on sparse-reward exploration.
+
+\cvsection{Writing}
+\href{https://rezashamji.substack.com/p/how-ai-actually-works}{How AI Actually Works} (May 2026);
+\href{https://rezashamji.substack.com/p/an-ai-researchers-plane-thoughts}{An AI Researcher's plane thoughts} (Mar 2026);
+\href{https://rezashamji.substack.com/p/are-graph-neural-networks-our-path}{Are Graph Neural Networks Our Path to Artificial General Intelligence?} (Dec 2025).
+
+\cvsection{Industry Experience}
+\role{Summer Business Analyst}{Jun -- Aug 2024}{McKinsey \& Company}
+Led a generative AI enablement plan and owned a supply-chain workstream covering supplier analysis and operations dashboards.
+
+\role{Quantitative ESG Research Analyst Intern}{Jun -- Aug 2023}{Los Angeles Capital Management}
+Developed an ESG factor model for portfolio selection and built Python/Spark pipelines for company-level climate risk analysis.
+
+\cvsection{Education}
+\textbf{Harvard University} \hfill May 2025\par
+A.B. in Computer Science (Secondary in Economics); GPA 3.71. Harvard Class Program Marshal.
+
+\cvsection{Skills}
+\textbf{Programming and ML:} Python, C++, Java, OCaml, SQL, PyTorch, JAX, Hugging Face Transformers.\par
+\textbf{Systems and data:} DDP, FSDP, DTensor, Slurm, NCCL, Docker, Spark, SQLite FTS5, FAISS.\par
+\textbf{Languages:} English (native); Mandarin (fluent).
+\end{document}

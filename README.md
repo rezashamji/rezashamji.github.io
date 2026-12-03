@@ -1,140 +1,72 @@
-# Reza Shamji
-
-**Research Associate** @ Zitnik Lab (Harvard Medical School)
-*Applying to **PhDs in mathematics**, Fall 2026 — chasing whether free will and consciousness can be mathematically modeled.*
-
-> **New essay → [How AI Actually Works](https://rezashamji.substack.com/p/how-ai-actually-works)** — AI from the ground up through the math, no buzzwords. Walks Vision Transformers from pixels → attention → vision-language models, and ends on the bigger question I'm chasing.
-
+---
+title: Reza Shamji
+layout: default
+permalink: /
 ---
 
-## Research Vision
+**Biomedical Informatics Research Associate** at the [Zitnik Lab, Harvard Medical School](https://dbmi.hms.harvard.edu/people/reza-shamji).
 
-**The question I want to spend my life on:** can free will and consciousness be **mathematically modeled** — or are humans, in some formal sense, *beyond* mathematics? That is the single thing I want to know before I die, and the reason I am applying to **PhDs in mathematics** this fall.
+I study how language models can use external evidence to reason reliably. In medicine, getting the right answer isn’t enough: we also need to be able to check how the model got there.
 
-**Why I'm starting in AI:** because it is the closest thing to **mathematically-defined human reasoning** I have seen in my lifetime, which makes it the right place to begin — even though it isn't the destination. Even "superintelligence," as it's usually defined, lives in the language of productivity and economic value, not the language of agency, free will, or consciousness. AI gets me near the math. The math is what I will need to take the bigger question further.
+[Download my CV (PDF)](/Reza_Shamji_CV.pdf) · [GitHub](https://github.com/rezashamji) · [LinkedIn](https://www.linkedin.com/in/rezashamji/)
 
-**Within AI, the bet I'm making:** backpropagation — the chain rule we use to update every weight in a network — *does not look like how brains actually learn*. Real neurons appear to update **locally**: each connection adjusts based on the activity of the two cells it sits between, sometimes gated by a chemical signal like dopamine. Backprop, by contrast, needs a global error signal that travels backwards across the entire network through carefully matched weights — something brains do not appear to implement. Whether the brain nonetheless *approximates* something gradient-like through some other mechanism is genuinely open. And backprop has its own problems even in silico — vanishing gradients, credit assignment, an implicit-bias story still unsettled. The honest position is that **the function-update rule is the open frontier**; if we want intelligences different from the ones gradient descent produces, that is where I want to look first.
+## Research Direction
 
-**And this is where the small question meets the large one.** The bet on alternatives to backprop holds in both directions AI could be heading. *If* the goal is to reach the human brain — the highest intelligence we have evidence of — backprop is the wrong tool, for the reasons above. *If* the goal is to surpass it (which I find more honest — humans have     placed ourselves at the center of the world, and assuming the brain is the ceiling of possible intelligence is the same instinct), backprop has scaled impressively and may keep doing so, but empirically, scaled backprop today has not even reached human-level intelligence. In either case, I think an alternative function-update rule is required — to close that gap, and to push past it.
+The question I want to spend my life on is whether **free will and consciousness can be modeled mathematically**. AI gives me a concrete place to start: we can specify how a model learns, what evidence it can use, and which parts of its reasoning we can check.
 
-That is what connects this work to the bigger question. I'm not claiming the math of free will and consciousness lives literally inside an alternative to backprop — that would be a leap. What I am claiming is that chasing such an alternative is the closest *grounded* AI problem to the question I actually care about: close enough to give me a real taste of the mathematical foundations, and concrete enough that I can do real work on it now — instead of waving hands about consciousness from the outside.
+I’m curious about what attention, training dynamics, and implicit bias can tell us about why current models work. I also want to understand what changes when we replace backpropagation’s global error signal with local learning rules or other ways of updating a model. These are concrete questions about learning, not a claim that a different update rule would explain consciousness.
 
-Before my PhD, I want to work on:
-- **Alternatives to gradient descent** as the substrate of learning — local update rules, energy-based methods, biologically-plausible updates, anything that lets a function improve itself without backprop's global signal
-- **The mathematics of why current architectures work at all** — attention, implicit bias, training dynamics — as the groundwork for proposing what comes after
-
----
-
-## ◆ <span style="color: #0F79D0;">Looking for Collaborations</span>
-
-I'm looking for collaborators before I submit math PhD applications this fall. If you work on **alternatives to backpropagation**, the **mathematics of why current architectures work**, or formal approaches to **consciousness, agency, or free will** (however speculative) — **I'd love to connect**. Early feedback and shared projects would help me ground my direction before applications.
-
----
-
-## Writing
-
-- **[How AI Actually Works](https://rezashamji.substack.com/p/how-ai-actually-works)** · *Substack, May 2026*
-  An explanation of AI from the ground up — through the math, with no prerequisites and no buzzwords. Walks Vision Transformers from pixels → patch embeddings → Q/K/V attention → vision-language models, and connects to the question I'm actually chasing: whether consciousness and free will can be mathematically modeled.
-- More writing at [rezashamji.substack.com](https://rezashamji.substack.com).
-
----
-
-## Preprints & Manuscripts
-
-- **[Democratizing AI Scientists using ToolUniverse](https://arxiv.org/abs/2509.23426)** · *arXiv 2025*
-  Zitnik Lab — Harvard Medical School · Co-author, advised by [Marinka Žitnik](https://zitniklab.hms.harvard.edu/bio/).
-  Open ecosystem enabling agent access to **1600+ scientific tools** ([aiscientist.tools](https://aiscientist.tools)). Partnered with Anthropic's Claude. ToolUniverse serves as an official research connector within Claude to power scientific discovery.
-  Featured in [Nature](https://www.nature.com/articles/d41586-025-03246-7), [Science](https://www.science.org/content/article/can-ai-capture-mind-boggling-complexity-human-cell), and [DecodingBio's BioByte](https://decodingbio.substack.com/p/biobyte-134-tooluniverse-democratizes).
-
-- **Understanding the Design Space and Cross-Modality Transfer for Vision-Language Models** · *ICML submission under review*
-  Kempner Institute (Harvard) · Co-author, advised by [Yilun Du](https://yilundu.github.io/) & [Sham Kakade](https://shamulent.github.io/).
-  Systematically mapped VLM design choices across image tokenizers, fusion architectures (Joint-Decoder, Cross-Attention, Mixture-of-Transformers), and layer-freezing recipes on a Qwen3 backbone, evaluating 50+ controlled configurations. Introduced three synthetic cross-modality transfer datasets (SpatialMap/Grid/Ring) with matched image-text task pairs to isolate AI reasoning from perception. *Manuscript/code available upon request.*
-
----
+I’d like to hear from people working on the mathematics of learning, alternatives to backpropagation, or formal accounts of agency, free will, and consciousness, especially across AI, mathematics, physics, and neuroscience.
 
 ## Research & Engineering
 
-### [Zitnik Lab](https://zitniklab.hms.harvard.edu/) — Research Associate  _(Sept 2025 – Present)_
+### [Zitnik Lab](https://zitniklab.hms.harvard.edu/) — Biomedical Informatics Research Associate _(2025 – Present)_
 
-**KG-Router — Knowledge-Graph–Grounded Routing for High-Stakes QA**
-- Building **KG-Router**: training an LLM agent to *route over typed tools* in a curated knowledge graph rather than free-generating answers. The goal is **reliable, auditable retrieval** in domains where hallucination has real consequences — medicine, law, science.
-- The shift in framing: stop asking *"what does the model say?"* and start asking *"which slice of grounded knowledge does it consult, and in what order?"* The routing policy is trained via **SFT followed by RL** on (query → tool sequence → grounded answer) traces, evaluated against ungrounded-LLM and naïve-RAG baselines.
-- Validating in medical QA first (HealthBench, AfriMedQA), with early results showing meaningful gains over both ungrounded and naïve-RAG baselines. The contribution I'm targeting, though, is the **methodology** — converting any heterogeneous knowledge graph into a typed tool surface an LLM can route over reliably — not the medical numbers themselves.
+- Study when external evidence from relational databases and knowledge graphs helps language models reason reliably, and how to make the evidence behind clinical answers easier to check.
+- Built a hybrid search datastore (SQLite FTS5 + FAISS) that lets researchers make their own collections searchable via a CLI or agent tools. Built a weekly refresh pipeline for European public-health dataset metadata.
+- Co-led an October 2026 [ToolUniverse workshop at Harvard Medical School](https://www.linkedin.com/posts/rezashamji_aiforscience-aiagents-activity-7515142537779802112-BtGc), helping 55 clinicians, faculty, and researchers set up the platform and use it on their own research questions.
+- Contributed a [GPT-OSS-20B integration](https://github.com/mims-harvard/CUREBench/pull/16) to the CURE-Bench starter kit.
 
-**External Stakeholder Collaboration**
-- Coordinating deliverables with **Gates Foundation** to translate research findings into deployable AI products
+### Kempner Institute — ML Research Engineer Intern, Multimodal AI _(Jun – Sept 2025)_
 
-**Infrastructure & ToolUniverse Integration**
-- Architected a hybrid **semantic-keyword datastore (SQLite FTS5 + FAISS)** with CLI + agent APIs, enabling researchers to convert lab-specific documents into AI-searchable collections for private or public use
-- Transformed **FAIR DCAT-AP metadata** into a weekly-refreshed database of ~300 EU public-health datasets (21 tools; disease surveillance, cancer registries, mortality) with structured filtering and automated link extraction
-- Integrated **AlphaFold (UniProt)** and **HHS MyHealthFinder** APIs to ground agent reasoning in structural biology and clinical guidance
-- Driving **CZI Biohub partnership** to integrate foundation models into ToolUniverse for molecular/protein discovery
-<small>Core infrastructure and findings underpin the [ToolUniverse preprint](https://arxiv.org/abs/2509.23426) ("Democratizing AI Scientists using ToolUniverse").</small>
+Advised by [Yilun Du](https://yilundu.github.io/) and [Sham Kakade](https://shamulent.github.io/).
 
+- Built end-to-end visual question answering benchmarks for ChartQA, RealWorldQA, MMT-Bench, MathVista, DocVQA, and TextVQA.
+- Integrated Qwen3-8B into cross-attention experiments and ran distributed training and evaluation on H100s with FSDP, DDP, Slurm, and Weights & Biases.
 
+## Preprints & Manuscripts
 
----
-
-### Kempner Institute — ML Research Engineer Intern (Multimodal AI)  _(Jun – Sept 2025)_
-
-Advised by [Yilun Du](https://yilundu.github.io/) & [Sham Kakade](https://shamulent.github.io/).
-
-**Large-Scale Ablation Study & Key Findings**
-- **Image tokenizers trained with text-aware objectives** consistently outperform text-blind tokenizers
-- **Modality-separated fusion (Mixture-of-Transformers)** with freezing recipes that preserve base LLM knowledge improves out-of-domain generalization
-- **Cross-modality transfer is limited** without tightly aligned/structured representations; image→text transfer stronger than text→image
-
-**Infrastructure & Benchmarking**
-- Built **end-to-end VQA benchmarking** for ChartQA, RealWorldQA, MMT-Bench, MathVista, DocVQA, TextVQA: dataset factories, OCR/table serialization, collate functions, and custom scorers (numeric relative-error, ANLS, MCQ)
-- Implemented configurable **query-key normalization** (LayerNorm, RMSNorm, custom) to stabilize OCR/vision token processing
-- Integrated **Qwen3-8B** into cross-attention fusion with selective freezing and developed a **YAML-driven LR scheduler registry** (cosine warmup, custom schedulers)
-- Ran multi-node training/eval (**FSDP/DDP on H100s**) using Slurm with W&B monitoring
-
-<small>Findings underpin the VLM architecture design space preprint (ICML 2026 submission under review, manuscript and code available upon request).</small>
-
----
+- **[ToolUniverse: An open platform for democratizing AI scientists](https://arxiv.org/abs/2509.23426)** · *arXiv preprint, 2025; revised 2026*. Co-author. The [open-source platform](https://aiscientist.tools/) gives language models a standard way to use more than 2,700 scientific tools and had 1.1M+ downloads across 131 countries as of Oct 2026.
+- **[Understanding the Design Space and Cross-Modality Transfer for Vision-Language Models](https://openreview.net/forum?id=xbc2l4NCzE)** · *Manuscript*. Co-author. Compared image tokenizers, fusion architectures, and layer-freezing strategies across 50+ vision-language model configurations. The study found that text-aware image tokenizers helped across tasks and that cross-modality transfer depended on how closely image and text representations were aligned.
 
 ## Selected Projects
 
-### ChainEnv RL Benchmarks (JAX)
+### [Find Pics](https://github.com/rezashamji/find_pics) _(in development)_
 
-A compact sandbox to probe **exploration under sparse rewards** in a tunable 1-D chain (pure, vectorized JAX; laptop-friendly).  
-**Repo:** [github.com/rezashamji/jax-chainenv-benchmarks](https://github.com/rezashamji/jax-chainenv-benchmarks)
+An iPhone prototype for searching a photo library in plain language and saving the results as albums, without uploading photos. It checks highly ranked items and samples the rest of the library to estimate how many matches it found, relative to the model doing the checking.
 
-- Compares **PPO, PQN, DDPG, SAC** with deterministic evaluation vs exploratory training.
-- Cleanly separates **exploration** from **optimization** and contrasts **on-policy** vs **off-policy** credit flow.
-- Shows that as difficulty rises, learning becomes **exploration-limited** (not optimizer-limited); SAC/PQN help when discovery is easy, harder settings need discrete critics or intrinsic bonuses/parallelism.
+### [ChainEnv RL Benchmarks](https://github.com/rezashamji/jax-chainenv-benchmarks)
 
----
+A laptop-friendly JAX benchmark for sparse-reward exploration. It compares PPO, PQN, DDPG, and SAC in a tunable one-dimensional environment to separate the difficulty of discovering a reward from the difficulty of learning from it.
 
-## Technical Skills
+## Writing
 
-- **Languages:** Python, C++, Java, OCaml, SQL  
-- **ML / DL:** PyTorch, JAX, HF Transformers & Tokenizers, TorchVision, WebDataset  
-- **Systems & Scaling:** DDP, FSDP, DTensor, Slurm, NCCL, Docker, Conda  
-- **Data / Tooling:** Pandas, NumPy, YAML, Weights & Biases  
-- **Hardware:** multi-node H100 / A100 (e.g., 4×4 GPUs with FSDP)
-
----
+- **[How AI Actually Works](https://rezashamji.substack.com/p/how-ai-actually-works)** · *May 2026*. A walk through the math of vision transformers, from pixels and patch embeddings to attention and vision-language models.
+- **[An AI Researcher’s plane thoughts](https://rezashamji.substack.com/p/an-ai-researchers-plane-thoughts)** · *March 2026*. Asks whether the math behind today’s language models is the best path toward intelligence.
+- **[Are Graph Neural Networks Our Path to Artificial General Intelligence?](https://rezashamji.substack.com/p/are-graph-neural-networks-our-path)** · *December 2025*. An introduction to how graph neural networks work.
 
 ## Education
 
-**Harvard University** — A.B. in Computer Science (Secondary in Economics)
-*May 2025*
+**Harvard University** — A.B. in Computer Science (Secondary in Economics), May 2025.
 
-**Relevant Coursework:** Algorithms & Limitations, Distributed Systems & Machine Organization, Semantics of Programming Languages, Probability, Linear Algebra
+## Technical Skills
 
----
-
-## Languages
+- **Languages:** Python, C++, Java, OCaml, SQL
+- **Machine learning:** PyTorch, JAX, Hugging Face Transformers and Tokenizers, TorchVision, WebDataset
+- **Systems and data:** DDP, FSDP, DTensor, Slurm, NCCL, Docker, Conda, pandas, NumPy, SQLite FTS5, FAISS, Weights & Biases
 
 English (native) · Mandarin (fluent)
 
----
+## Contact
 
-## Contact & Links
-
-- Email:  reza_shamji@hms.harvard.edu 
-- LinkedIn:  [LinkedIn Profile](https://www.linkedin.com/in/rezashamji/)  
-- GitHub:  [GitHub Profile](https://github.com/rezashamji)
-- CV: [Download CV (PDF)](/Reza_Shamji_CV.pdf)
+[reza_shamji@hms.harvard.edu](mailto:reza_shamji@hms.harvard.edu) · [LinkedIn](https://www.linkedin.com/in/rezashamji/) · [GitHub](https://github.com/rezashamji) · [Substack](https://rezashamji.substack.com/)
