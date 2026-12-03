@@ -1,3 +1,5 @@
 title: Reza Shamji
-description: Research Associate @ Zitnik Lab | Theoretical Deep Learning & LLM Reasoning
+description: Biomedical AI researcher at Harvard Medical School working on verifiable reasoning
 image: /assets/css/images/profile.jpg
+exclude:
+  - cv/
