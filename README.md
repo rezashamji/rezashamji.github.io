@@ -28,14 +28,11 @@
 ## Publications, manuscripts & posters
 
 - **[ToolUniverse: an open platform for democratizing AI scientists](https://doi.org/10.1038/s41592-026-03412-3)** · *Nature Methods*, 2026
-  S. Gao, R. Zhu, P. Sui, Z. Kong, S. Aldogom, Y. Huang, A. Noori, **R. Shamji**, K. Parvataneni, T. Tsiligkaridis, M. Zitnik · [arXiv](https://arxiv.org/abs/2509.23426) · [code](https://github.com/mims-harvard/ToolUniverse) · [aiscientist.tools](https://aiscientist.tools)
-  An open ecosystem that lets AI agents call 2,700+ scientific tools through one standard interface. 1.3M+ PyPI downloads, ~1.9K GitHub stars, and an Anthropic-verified connector in Claude. Featured in [Nature](https://www.nature.com/articles/d41586-025-03246-7), [Science](https://www.science.org/content/article/can-ai-capture-mind-boggling-complexity-human-cell), and [Decoding Bio's BioByte](https://decodingbio.substack.com/p/biobyte-134-tooluniverse-democratizes).
-
-- **Rewarding Evidence-Verified Reasoning That the Answer Needs: Claim-Level Credit Assignment for Search Agents** · *manuscript in preparation*
-  An RL reward that credits a search agent's claims only when they are both verified against retrieved evidence and necessary for the correct answer, tested on multi-hop QA and WHO clinical guidelines.
+  S. Gao, … **R. Shamji**, … M. Zitnik · [arXiv](https://arxiv.org/abs/2509.23426) · [code](https://github.com/mims-harvard/ToolUniverse) · [aiscientist.tools](https://aiscientist.tools)
+  An open ecosystem that lets AI agents call 2,700+ scientific tools through one standard interface. **1.3M+ downloads**, ~1.9K GitHub stars, and an **Anthropic-verified connector in Claude**. Featured in [Nature](https://www.nature.com/articles/d41586-025-03246-7), [Science](https://www.science.org/content/article/can-ai-capture-mind-boggling-complexity-human-cell), and [Decoding Bio's BioByte](https://decodingbio.substack.com/p/biobyte-134-tooluniverse-democratizes).
 
 - **GuidelineLM: Clinical Decision Support with Cited Evidence** · *Poster, HMS DBMI Science Day 2026* · **Best Poster Award (3rd place)**
-  **R. Shamji**, M. Zitnik. An 8B open model, trained with supervised fine-tuning then reinforcement learning, that searches WHO guidelines and cites its evidence. It matches GPT-6 Astra's closed-book decision accuracy (71.7%), and RL raised the share of cited claims supported by their passage from 66.5% to 86.9%.
+  **R. Shamji**, M. Zitnik. An 8B open model, trained with supervised fine-tuning then reinforcement learning, that searches WHO guidelines and cites its evidence. **It matches GPT-6 Astra's closed-book decision accuracy (71.7%)**, and RL raised the share of cited claims supported by their passage from 66.5% to **86.9%**.
 
 - **Understanding the Design Space and Cross-Modality Transfer for Vision-Language Models** · *manuscript, 2025*
   T. Ngotiaoco, Y. Mazloumi, L. Lam, R. Zhao, **R. Shamji**, S. Kakade, Y. Du. 50+ controlled VLM configurations across image tokenizers, fusion architectures, and freezing recipes on a Qwen3 backbone.
@@ -48,11 +45,11 @@
 
 **Grounded clinical reasoning (Gates Foundation)**
 - Lead the lab's Gates Foundation–funded project: training open LLMs (Qwen3; SFT → GRPO) to search 6,000+ clinical guidelines and cite the passage behind every claim, aimed at clinicians in low-resource settings
-- 8B model matches GPT-6 Astra's closed-book decision accuracy (71.7%); 86.9% of cited claims are supported by their passage; in clinician review, 87% of claims were judged correct and supported
-- Present results to Gates Foundation program staff; one of two lab members selected for the invite-only Gates Build-a-thon (Seattle, Mar 2026), where I built and presented **ARK+**, a clinician-feedback memory layer for the lab's knowledge-graph agent, to 100+ attendees
+- **8B model matches GPT-6 Astra's closed-book decision accuracy (71.7%)**; **86.9%** of cited claims are supported by their passage; in clinician review, 87% of claims were judged correct and supported
+- Present results to Gates Foundation program staff; **one of two lab members selected for the invite-only Gates Build-a-thon** (Seattle, Mar 2026), where I built and presented **ARK+**, a clinician-feedback memory layer for the lab's knowledge-graph agent, to 100+ attendees
 
 **Claim-level credit assignment for search agents**
-- Designing RL rewards that credit only evidence-verified reasoning the answer needs, in a matched Search-R1 setup with an LLM judge and held-out validation; multi-node RL on Harvard's Slurm cluster
+- Designing an RL reward that credits a search agent's claims only when they are verified against retrieved evidence *and* needed for the correct answer, in a matched Search-R1 setup with an LLM judge and held-out validation; multi-node RL on Harvard's Slurm cluster
 
 **ToolUniverse** (*Nature Methods* 2026) — about 9K merged lines
 - **Hybrid semantic-keyword datastore** (SQLite FTS5 + FAISS, CLI, Hugging Face sync) so any lab can make its documents searchable by agents
@@ -80,7 +77,7 @@ Advised by [Yilun Du](https://yilundu.github.io/) & [Sham Kakade](https://shamul
 Search your photo library in plain English, entirely on the phone (Swift, Core ML). Unlike typical search, it tells you what it might have missed: a 95% lower bound on how many matching photos it found. ~70K lines, 410 tests.
 
 ### [ChainEnv RL Benchmarks](https://github.com/rezashamji/jax-chainenv-benchmarks) (JAX)
-Built as a trial project for FLAIR (Jakob Foerster's lab, Oxford), which led to a research-visitor offer. A tunable 1-D chain for probing exploration under sparse rewards, comparing PPO, PQN, DDPG, and SAC; it shows that as difficulty rises, learning becomes exploration-limited rather than optimizer-limited. Built on the [PureJaxRL / purejaxql](https://github.com/mttga/purejaxql) codebase.
+A tunable 1-D chain for probing exploration under sparse rewards, comparing PPO, PQN, DDPG, and SAC; it shows that as difficulty rises, learning becomes exploration-limited rather than optimizer-limited. Built on the [PureJaxRL / purejaxql](https://github.com/mttga/purejaxql) codebase.
 
 ---
 
@@ -95,8 +92,8 @@ Built as a trial project for FLAIR (Jakob Foerster's lab, Oxford), which led to 
 ## Honors & service
 
 - Best Poster Award (3rd place), HMS DBMI Science Day 2026
-- IPN Momentum Founders Cohort, 2026
 - Harvard Class Program Marshal, Class of 2025
+- IPN Momentum Founders Cohort, 2026
 - Aga Khan community service (2015–present): Youth & Sports Board, Northeast coordinator (2026–27); designed and led a week-long youth program for 130 participants
 
 ---
