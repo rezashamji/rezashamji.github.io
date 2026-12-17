@@ -162,3 +162,24 @@ footer{margin-top:56px;padding:28px 0 48px;border-top:1px solid var(--line);colo
 .hook-inner{height:auto;padding-top:0}
 .hook-sub{font-size:17px;margin-top:16px}
 .modes{margin-top:22px}
+/* polish */
+.creds a{font-size:13px;color:#e9ebf0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 12px;transition:all .15s}
+.creds a:hover{background:#fff;color:#0b0d12;text-decoration:none}
+.chip.accent{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip.accent:hover{filter:brightness(1.08)}
+.chip.big{font-size:15px;padding:9px 16px}
+nav.top .links a.navcv{background:var(--ink);color:#fff;border-radius:999px;padding:6px 13px}
+nav.top .links a.navcv:hover{color:#fff;opacity:.9}
+.item{gap:24px;padding:18px 0;align-items:stretch}
+.item .thumb{aspect-ratio:auto;min-height:170px;height:100%}
+.item .thumb.contain img{max-height:240px}
+section{padding:36px 0 4px}
+.moments{grid-template-columns:repeat(4,1fr);gap:12px}
+.moments img{height:180px}
+.contact{margin-top:20px;background:var(--soft);border-radius:18px;padding:30px 32px}
+.contact h2{margin-bottom:8px}
+.zh-box{padding:20px 24px;margin-top:16px}
+.zh-name-big{font-size:26px}
+.zh-box p{font-size:15.5px;margin-top:8px}
+.zh-link{display:inline-block;margin-top:10px;font-size:14px;font-weight:500;color:var(--accent)}
+@media (max-width:760px){.moments{grid-template-columns:1fr 1fr}.item .thumb{height:auto;aspect-ratio:16/10}}

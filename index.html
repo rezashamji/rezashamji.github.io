@@ -18,7 +18,7 @@
 
 <nav class="top"><div class="wrap">
   <a class="brand" href="#">Reza Shamji</a>
-  <div class="links"><a href="#news">News</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="Reza_Shamji_CV.pdf">CV</a></div>
+  <div class="links"><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="navcv" href="Reza_Shamji_CV.pdf">Download CV</a></div>
 </div></nav>
 
 <section id="hook" class="hook">
@@ -32,7 +32,7 @@
     </div>
     <p id="choice-caption" class="caption"></p>
     <div class="creds">
-      <span>Zitnik Lab, Harvard Medical School</span><span><i>Nature Methods</i> 2026 (ToolUniverse)</span><span>Best Poster Award 2026</span><span>Gates Foundation project lead</span>
+      <a href="https://zitniklab.hms.harvard.edu/">Zitnik Lab, Harvard Medical School ↗</a><a href="https://doi.org/10.1038/s41592-026-03412-3"><i>Nature Methods</i> 2026 (ToolUniverse) ↗</a><a href="#publications">Best Poster Award 2026 ↓</a><a href="#experience">Gates Foundation project lead ↓</a>
     </div>
     <a class="scroll-cue" href="#about" data-en="See the work ↓" data-zh="看看我的研究 ↓">See the work ↓</a>
   </div>
@@ -46,8 +46,8 @@
     <div class="role">AI Researcher at the <a href="https://zitniklab.hms.harvard.edu/">Zitnik Lab</a>, <a href="https://dbmi.hms.harvard.edu/">Harvard Medical School</a></div>
     <p class="lede">I train AI agents whose <em>every claim can be checked against evidence</em>. My work spans reinforcement learning for language agents, grounded clinical reasoning, and tools that let AI do science. I co-authored <a href="https://doi.org/10.1038/s41592-026-03412-3"><b>ToolUniverse</b></a> (<i>Nature Methods</i> 2026) and lead the lab's Gates Foundation–funded clinical reasoning project.</p>
     <div class="chips">
-      <a class="chip primary" href="Reza_Shamji_CV.pdf">CV</a>
-      <a class="chip" href="mailto:rezamshamji@gmail.com">Email</a>
+      <a class="chip accent" href="mailto:rezamshamji@gmail.com">✉ Email me</a>
+      <a class="chip primary" href="Reza_Shamji_CV.pdf">↓ Download CV</a>
       <a class="chip" href="https://github.com/rezashamji">GitHub</a>
       <a class="chip" href="https://www.linkedin.com/in/rezashamji/">LinkedIn</a>
       <a class="chip" href="https://x.com/Reza_Shamji">X</a>
@@ -67,34 +67,6 @@
 </div>
 
 
-<section id="moments" class="moments">
-  <figure><img src="assets/img/scienceday.jpg" alt="Reza with his GuidelineLM poster and Best Poster Award"><figcaption><b>Best Poster Award</b> · HMS DBMI Science Day 2026</figcaption></figure>
-  <figure><img src="assets/img/workshop.jpg" alt="Reza presenting at the HMS ToolUniverse workshop"><figcaption><b>Teaching</b> · AI Scientists with ToolUniverse, HMS 2026</figcaption></figure>
-  <figure class="vid"><a href="https://www.youtube.com/watch?v=Qor3trIbLnU"><img src="https://i.ytimg.com/vi/Qor3trIbLnU/hqdefault.jpg" alt="Demo video: European health data in ToolUniverse"><span class="play">▶</span></a><figcaption><b>Demo</b> · European health data in ToolUniverse (2 min)</figcaption></figure>
-</section>
-
-<section id="news">
-  <h2>News</h2>
-  <ul class="news">
-    <li><span class="d">Dec 2026</span><span><b>ToolUniverse</b> is out in <a href="https://doi.org/10.1038/s41592-026-03412-3"><i>Nature Methods</i></a>.</span></li>
-    <li><span class="d">Nov 2026</span><span>Selected for the <b>IPN Momentum Founders Cohort</b> (Austin).</span></li>
-    <li><span class="d">Oct 2026</span><span><b>Lead instructor</b> for the HMS workshop <i>AI Scientists with ToolUniverse</i>, for ~55 physicians, faculty, and PhD students.</span></li>
-    <li><span class="d">Sep 2026</span><span><b>Best Poster Award (3rd place)</b> at HMS DBMI Science Day for <i>GuidelineLM</i>.</span></li>
-    <li><span class="d">Mar 2026</span><span>Selected for the invite-only <b>Gates Foundation Build-a-thon</b> in Seattle; built and presented ARK+, a clinician-feedback memory layer.</span></li>
-    <li><span class="d">Sep 2025</span><span>Joined the <a href="https://zitniklab.hms.harvard.edu/">Zitnik Lab</a> at Harvard Medical School.</span></li>
-    <li><span class="d">Jun 2025</span><span>ML Research Engineer Intern at the <a href="https://kempnerinstitute.harvard.edu/">Kempner Institute</a>, working on vision-language models with Yilun Du and Sham Kakade.</span></li>
-    <li><span class="d">May 2025</span><span>Graduated from Harvard (A.B. Computer Science); Class Program Marshal.</span></li>
-  </ul>
-</section>
-
-<section id="research">
-  <h2>Research</h2>
-  <p><b>Verifiable reasoning.</b> Language models answer fluently, but in medicine a fluent answer you can't check is worse than none. I train small, open models to search an evidence collection and cite the exact passage behind every claim, so a clinician can verify an answer instead of trusting it. My current focus is the reinforcement-learning reward itself: grounding rewards move accuracy unpredictably, so I'm designing <b>claim-level credit assignment</b> that rewards only the claims that are both verified against evidence <i>and</i> needed for the right answer.</p>
-  <p><b>Why it matters to me.</b> Before we can ask whether an agent <i>chose</i>, we have to see why it acted. Checkable reasoning lets us do that, in a machine first. <a href="#why">More →</a></p>
-</section>
-
-
-
 <section id="publications">
   <h2>Publications & posters</h2>
 
@@ -105,7 +77,7 @@
       <div class="authors">S. Gao, … <b>R. Shamji</b>, … M. Zitnik</div>
       <span class="venue">Nature Methods 2026</span><span class="venue gray">1.3M+ downloads</span><span class="venue gray">1.9K★</span>
       <p class="desc">An open ecosystem that lets AI agents use 2,700+ scientific tools through one standard interface, with an Anthropic-verified connector in Claude. I built its hybrid search datastore, 21 EU public-health tools, AlphaFold and HHS MyHealthFinder tools, and ESM-C protein embeddings as a remote tool. Featured in <a href="https://www.nature.com/articles/d41586-025-03246-7">Nature</a>, <a href="https://www.science.org/content/article/can-ai-capture-mind-boggling-complexity-human-cell">Science</a>, and <a href="https://decodingbio.substack.com/p/biobyte-134-tooluniverse-democratizes">BioByte</a>.</p>
-      <div class="links"><a href="https://doi.org/10.1038/s41592-026-03412-3">paper</a><a href="https://arxiv.org/abs/2509.23426">arXiv</a><a href="https://github.com/mims-harvard/ToolUniverse">code</a><a href="https://aiscientist.tools">website</a><a href="https://www.youtube.com/watch?v=Qor3trIbLnU">video: EU health data</a><a href="https://www.youtube.com/watch?v=Rnkl01Mi-V8">video: make your data searchable</a><a href="https://github.com/ccb-hms/tooluniverse-ai-workshop">workshop materials</a></div>
+      <div class="links"><a href="https://doi.org/10.1038/s41592-026-03412-3">paper</a><a href="https://arxiv.org/abs/2509.23426">arXiv</a><a href="https://github.com/mims-harvard/ToolUniverse">code</a><a href="https://aiscientist.tools">website</a><a href="https://www.youtube.com/watch?v=Qor3trIbLnU">video: EU health data</a><a href="https://www.youtube.com/watch?v=Rnkl01Mi-V8">video: make your data searchable</a><a href="https://www.youtube.com/watch?v=fManSJlSs60">lab overview video</a><a href="https://github.com/ccb-hms/tooluniverse-ai-workshop">workshop materials</a></div>
     </div>
   </div>
 
@@ -179,6 +151,37 @@
     </div>
   </div>
 </section>
+
+<section id="moments" class="moments">
+  <figure><img src="assets/img/scienceday.jpg" alt="Reza with his GuidelineLM poster and Best Poster Award"><figcaption><b>Best Poster Award</b> · HMS DBMI Science Day 2026</figcaption></figure>
+  <figure><img src="assets/img/workshop.jpg" alt="Reza presenting at the HMS ToolUniverse workshop"><figcaption><b>Teaching</b> · HMS ToolUniverse workshop 2026</figcaption></figure>
+  <figure class="vid"><a href="https://www.youtube.com/watch?v=Qor3trIbLnU"><img src="https://i.ytimg.com/vi/Qor3trIbLnU/hqdefault.jpg" alt="My demo: European health data in ToolUniverse"><span class="play">▶</span></a><figcaption><b>My demo</b> · EU health data for AI agents</figcaption></figure>
+  <figure class="vid"><a href="https://www.youtube.com/watch?v=Rnkl01Mi-V8"><img src="https://i.ytimg.com/vi/Rnkl01Mi-V8/hqdefault.jpg" alt="My demo: make your data searchable in ToolUniverse"><span class="play">▶</span></a><figcaption><b>My demo</b> · Make your data agent-searchable</figcaption></figure>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+  <ul class="news">
+    <li><span class="d">Dec 2026</span><span><b>ToolUniverse</b> is out in <a href="https://doi.org/10.1038/s41592-026-03412-3"><i>Nature Methods</i></a>.</span></li>
+    <li><span class="d">Nov 2026</span><span>Selected for the <b>IPN Momentum Founders Cohort</b> (Austin).</span></li>
+    <li><span class="d">Oct 2026</span><span><b>Lead instructor</b> for the HMS workshop <i>AI Scientists with ToolUniverse</i>, for ~55 physicians, faculty, and PhD students.</span></li>
+    <li><span class="d">Sep 2026</span><span><b>Best Poster Award (3rd place)</b> at HMS DBMI Science Day for <i>GuidelineLM</i>.</span></li>
+    <li><span class="d">Mar 2026</span><span>Selected for the invite-only <b>Gates Foundation Build-a-thon</b> in Seattle; built and presented ARK+, a clinician-feedback memory layer.</span></li>
+    <li><span class="d">Sep 2025</span><span>Joined the <a href="https://zitniklab.hms.harvard.edu/">Zitnik Lab</a> at Harvard Medical School.</span></li>
+    <li><span class="d">Jun 2025</span><span>ML Research Engineer Intern at the <a href="https://kempnerinstitute.harvard.edu/">Kempner Institute</a>, working on vision-language models with Yilun Du and Sham Kakade.</span></li>
+    <li><span class="d">May 2025</span><span>Graduated from Harvard (A.B. Computer Science); Class Program Marshal.</span></li>
+  </ul>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+  <p><b>Verifiable reasoning.</b> Language models answer fluently, but in medicine a fluent answer you can't check is worse than none. I train small, open models to search an evidence collection and cite the exact passage behind every claim, so a clinician can verify an answer instead of trusting it. My current focus is the reinforcement-learning reward itself: grounding rewards move accuracy unpredictably, so I'm designing <b>claim-level credit assignment</b> that rewards only the claims that are both verified against evidence <i>and</i> needed for the right answer.</p>
+  <p><b>Why it matters to me.</b> Before we can ask whether an agent <i>chose</i>, we have to see why it acted. Checkable reasoning lets us do that, in a machine first. <a href="#why">More →</a></p>
+</section>
+
+
+
+
 
 <section id="experience">
   <h2>Experience</h2>
@@ -273,11 +276,17 @@
 </section>
 
 
+<section id="contact" class="contact">
+  <h2>Get in touch</h2>
+  <p>I'm always glad to talk about verifiable reasoning, RL for language agents, AI for science, and formal approaches to agency.</p>
+  <div class="chips"><a class="chip accent big" href="mailto:rezamshamji@gmail.com">✉ rezamshamji@gmail.com</a><a class="chip primary big" href="Reza_Shamji_CV.pdf">↓ Download CV</a><a class="chip big" href="https://www.linkedin.com/in/rezashamji/">LinkedIn</a><a class="chip big" href="https://x.com/Reza_Shamji">X</a></div>
+</section>
+
 <section id="zh" class="zh-box">
   <div class="zh-name-big" title="">沈虹 <span>Shěn Hóng</span></div>
   <p><b>我会说中文，也一直想多练习！</b>如果你的研究兴趣和我相近，欢迎联系我，用中文聊聊研究，也帮我练练口语。</p>
   <p class="en">I speak Mandarin and love to practice. If our interests overlap, reach out — I'd be glad to talk research in Chinese.</p>
-  <a class="chip primary" href="mailto:rezamshamji@gmail.com?subject=%E4%BD%A0%E5%A5%BD%20Reza">发邮件给我 · Email me</a>
+  <a class="zh-link" href="mailto:rezamshamji@gmail.com?subject=%E4%BD%A0%E5%A5%BD%20Reza">用中文给我发邮件 →</a>
 </section>
 
 </main>
