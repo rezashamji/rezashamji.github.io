@@ -93,12 +93,13 @@
   </div>
 
   <div class="item">
-    <div class="thumb text">Vision-language model design space</div>
+    <a class="thumb contain wide" href="https://openreview.net/forum?id=xbc2l4NCzE"><img src="assets/img/vlm_architectures.jpg" alt="Three VLM fusion architectures: Joint-Decoder, Cross-Attention, Mixture-of-Transformers"></a>
     <div>
       <h3>Understanding the Design Space and Cross-Modality Transfer for Vision-Language Models</h3>
       <div class="authors">T. Ngotiaoco, Y. Mazloumi, L. Lam, R. Zhao, <b>R. Shamji</b>, S. Kakade, Y. Du</div>
       <span class="venue gray">Manuscript, 2025</span>
       <p class="desc">50+ controlled VLM configurations across image tokenizers, fusion architectures, and freezing recipes on a Qwen3 backbone, plus synthetic datasets that separate reasoning from perception.</p>
+      <div class="links"><a href="https://openreview.net/forum?id=xbc2l4NCzE">OpenReview</a></div>
     </div>
   </div>
 </section>
@@ -106,9 +107,12 @@
 <section id="projects">
   <h2>Projects</h2>
   <div class="item">
-    <a class="thumb art fp" href="https://github.com/rezashamji/find_pics">
-      <div class="pipe"><span>187K photos</span><i>→</i><span>PE-Core embeddings</span><i>→</i><span>ranking head</span><i>→</i><span>2B facts model</span><i>→</i><span>4-bit VLM judge</span></div>
-      <div class="big">≥ X% found<small>95% confidence</small></div>
+    <a class="thumb art phonewrap" href="https://github.com/rezashamji/find_pics" aria-label="find_pics demo animation">
+      <div class="phone"><div class="notch"></div>
+        <div class="psearch"><span class="q" id="fp-q"></span><span class="cur">|</span></div>
+        <div class="pgrid" id="fp-grid"></div>
+        <div class="pfound"><b id="fp-n">0</b> matches · found <b id="fp-r">≥ 0%</b><small>95% confidence · on-device</small></div>
+      </div>
     </a>
     <div>
       <h3><a href="https://github.com/rezashamji/find_pics">find_pics — private, on-device photo search that tells you what it missed</a></h3>
@@ -124,12 +128,7 @@
   </div>
 
   <div class="item">
-    <div class="thumb art term"><pre><b>$ autobuild</b> "an AI news reader"
-<span>›</span> spec ……… done
-<span>›</span> research  5 agents ∥  2.4×
-<span>›</span> build     5 agents ∥  3.1×
-<span>?</span> signup needed → <u>Telegram</u>
-<span>✓</span> deployed · live</pre></div>
+    <div class="thumb art term"><div class="tbar"><i></i><i></i><i></i></div><pre id="ab-term"></pre></div>
     <div>
       <h3>autobuild — a multi-agent system that takes an idea to a deployed app</h3>
       <span class="venue">Agents · Claude Code</span>
@@ -142,7 +141,7 @@
   </div>
 
   <div class="item">
-    <div class="thumb art bench"><div class="big">GPT-OSS-20B<small>CURE-Bench starter kit</small></div></div>
+    <div class="thumb art bench"><div class="qcard"><div class="qq">A patient on warfarin needs an antibiotic. Which is safest?</div><div class="opts"><span>A</span><span class="ok">B</span><span>C</span><span>D</span></div><div class="qm">GPT-OSS-20B · reasoning ✓</div></div></div>
     <div>
       <h3>CURE-Bench: open reasoning model support for a NeurIPS 2025 competition</h3>
       <span class="venue gray">NeurIPS 2025 competition</span>
@@ -278,7 +277,7 @@
 
 <section id="contact" class="contact">
   <h2>Get in touch</h2>
-  <p>I'm always glad to talk about verifiable reasoning, RL for language agents, AI for science, and formal approaches to agency.</p>
+  <p>Research collaborations, PhD and job opportunities, or a big question about intelligence and free will: I'd love to hear from you.</p>
   <div class="chips"><a class="chip accent big" href="mailto:rezamshamji@gmail.com">✉ rezamshamji@gmail.com</a><a class="chip primary big" href="Reza_Shamji_CV.pdf">↓ Download CV</a><a class="chip big" href="https://www.linkedin.com/in/rezashamji/">LinkedIn</a><a class="chip big" href="https://x.com/Reza_Shamji">X</a></div>
 </section>
 
@@ -291,9 +290,8 @@
 
 </main>
 
-<footer><div class="wrap">
-  © 2026 Reza Shamji · <a href="mailto:rezamshamji@gmail.com">rezamshamji@gmail.com</a> · Always glad to talk about verifiable reasoning, RL for language agents, and formal approaches to agency.
-</div></footer>
+<footer><div class="wrap"><span>© 2026 Reza Shamji 沈虹</span><span><a href="mailto:rezamshamji@gmail.com">rezamshamji@gmail.com</a> · <a href="Reza_Shamji_CV.pdf">CV</a> · <a href="https://www.linkedin.com/in/rezashamji/">LinkedIn</a> · <a href="https://github.com/rezashamji">GitHub</a> · <a href="https://x.com/Reza_Shamji">X</a></span></div></footer>
 <script src="assets/js/choice.js"></script>
+<script src="assets/js/projects.js"></script>
 </body>
 </html>
