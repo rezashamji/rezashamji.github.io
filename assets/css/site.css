@@ -221,3 +221,18 @@ section{padding:36px 0 4px}
 footer{font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .thumb.term pre{font-size:11px;line-height:1.75}
+/* show whole images, never crop */
+.item .thumb:not(.art){height:auto;min-height:0;aspect-ratio:auto;align-self:start;background:#fff}
+.item .thumb:not(.art) img{width:100%;height:auto;object-fit:contain;display:block}
+.item .thumb.contain:not(.art) img{max-height:none;padding:16px}
+.item .thumb.wide img{padding:6px}
+.moments{align-items:start}
+.moments img{height:auto;aspect-ratio:auto;object-fit:contain}
+.moments .vid img{aspect-ratio:16/9;object-fit:cover}
+/* use the width */
+.wrap{max-width:1180px;padding:0 32px}
+.item{grid-template-columns:340px 1fr;gap:30px}
+.exp{grid-template-columns:170px 1fr}
+.hero{grid-template-columns:1fr 240px}
+.why p{max-width:none}
+.contact p{max-width:820px}
