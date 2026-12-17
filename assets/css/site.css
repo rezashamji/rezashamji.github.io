@@ -157,3 +157,8 @@ footer{margin-top:56px;padding:28px 0 48px;border-top:1px solid var(--line);colo
 .creds span{font-size:13px;color:#e9ebf0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 11px}
 .caption{min-height:0}
 .hook-inner > *{flex-shrink:0}.caption{margin-bottom:4px}
+.hook-title{font-size:clamp(40px,5.2vw,64px);margin-top:12px}
+.hook{height:auto;min-height:0;padding:72px 0 56px}
+.hook-inner{height:auto;padding-top:0}
+.hook-sub{font-size:17px;margin-top:16px}
+.modes{margin-top:22px}
