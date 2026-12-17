@@ -236,3 +236,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .hero{grid-template-columns:1fr 240px}
 .why p{max-width:none}
 .contact p{max-width:820px}
+.moments{grid-template-columns:repeat(5,1fr)}
+.lede.big-q{margin-top:14px;font-size:17px;border-left:3px solid var(--accent);padding-left:14px}
+.math{font-family:ui-monospace,Menlo,monospace;font-size:.9em;background:var(--soft);padding:1px 6px;border-radius:5px;color:var(--ink);white-space:nowrap}
+details.essay{margin-top:10px}
+details.essay summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:15px;list-style:none}
+details.essay summary::-webkit-details-marker{display:none}
+details.essay[open] summary{margin-bottom:6px}
+details.essay p{font-size:15.5px;line-height:1.7;margin-top:10px;color:var(--body)}
+@media (max-width:760px){.moments{grid-template-columns:1fr 1fr}}

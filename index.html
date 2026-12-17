@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/img/headshot.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=5">
+<link rel="stylesheet" href="assets/css/site.css?v=6">
 </head>
 <body>
 
@@ -45,6 +45,13 @@
     <h2 class="name">Reza Shamji <span class="zh-name">沈虹</span></h2>
     <div class="role">AI Researcher at the <a href="https://zitniklab.hms.harvard.edu/">Zitnik Lab</a>, <a href="https://dbmi.hms.harvard.edu/">Harvard Medical School</a></div>
     <p class="lede">I train AI agents whose <em>every claim can be checked against evidence</em>. My work spans reinforcement learning for language agents, grounded clinical reasoning, and tools that let AI do science. I co-authored <a href="https://doi.org/10.1038/s41592-026-03412-3"><b>ToolUniverse</b></a> (<i>Nature Methods</i> 2026) and lead the lab's Gates Foundation–funded clinical reasoning project.</p>
+    <p class="lede big-q"><b>The question that drives me:</b> are free will and consciousness just math? If a function trained on enough data can seem to think, maybe each of my choices is just <span class="math">P(action | evolution, nature, nurture)</span>. I want to find out whether my choices are my own, or just samples.</p>
+    <details class="essay"><summary>Why I care →</summary>
+      <p>In 2022, ChatGPT was the first time I saw a mathematical function, input in and output out, that seemed to think like a person. I grew up obsessed with Harry Potter, and this felt like magic, except I was awake. It also worked across every field at once, the kind of impact I had always wanted my own work to have.</p>
+      <p>Now I build these systems and train their reasoning myself, and up close they are surprisingly simple. What we call "reasoning" imitates human thinking, but it isn't the same thing. That leaves me with a question I can't shake: if a function trained on a big enough corpus can do this, who's to say we aren't machines too? Maybe our corpus is evolution. Maybe the movement of my right arm right now is just <span class="math">P(A | B)</span>, where B is evolution, nature, nurture, and my family.</p>
+      <p>My hero is Richard Feynman, because he explains everything from first principles; if I can't explain my research to an elementary school student, I don't really understand it. Every paper I read, and almost every conversation I have, eventually comes down to the math: plus, minus, times, divide. Physics is that math, tested against reality. So I start with the easiest conscious being I can experiment on, myself, and follow it down to the atom. What moves an atom? As far as we know, it samples from a probability distribution.</p>
+      <p>Training AI agents whose every reason can be checked is where I start, because it is the one kind of mind we can build, open up, and test.</p>
+    </details>
     <div class="chips">
       <a class="chip accent" href="mailto:rezamshamji@gmail.com">✉ Email me</a>
       <a class="chip primary" href="Reza_Shamji_CV.pdf">↓ Download CV</a>
@@ -157,6 +164,7 @@
   <figure><img src="assets/img/workshop.jpg" alt="Reza presenting at the HMS ToolUniverse workshop"><figcaption><b>Teaching</b> · HMS ToolUniverse workshop 2026</figcaption></figure>
   <figure class="vid"><a href="https://www.youtube.com/watch?v=Qor3trIbLnU"><img src="https://i.ytimg.com/vi/Qor3trIbLnU/hqdefault.jpg" alt="My demo: European health data in ToolUniverse"><span class="play">▶</span></a><figcaption><b>My demo</b> · EU health data for AI agents</figcaption></figure>
   <figure class="vid"><a href="https://www.youtube.com/watch?v=Rnkl01Mi-V8"><img src="https://i.ytimg.com/vi/Rnkl01Mi-V8/hqdefault.jpg" alt="My demo: make your data searchable in ToolUniverse"><span class="play">▶</span></a><figcaption><b>My demo</b> · Make your data agent-searchable</figcaption></figure>
+  <figure class="vid"><a href="https://www.youtube.com/watch?v=fManSJlSs60"><img src="https://i.ytimg.com/vi/fManSJlSs60/hqdefault.jpg" alt="ToolUniverse overview video"><span class="play">▶</span></a><figcaption><b>ToolUniverse</b> · official overview (from aiscientist.tools)</figcaption></figure>
 </section>
 
 <section id="news">
@@ -176,7 +184,7 @@
 <section id="research">
   <h2>Research</h2>
   <p><b>Verifiable reasoning.</b> Language models answer fluently, but in medicine a fluent answer you can't check is worse than none. I train small, open models to search an evidence collection and cite the exact passage behind every claim, so a clinician can verify an answer instead of trusting it. My current focus is the reinforcement-learning reward itself: grounding rewards move accuracy unpredictably, so I'm designing <b>claim-level credit assignment</b> that rewards only the claims that are both verified against evidence <i>and</i> needed for the right answer.</p>
-  <p><b>Why it matters to me.</b> Before we can ask whether an agent <i>chose</i>, we have to see why it acted. Checkable reasoning lets us do that, in a machine first. <a href="#why">More →</a></p>
+  <p><b>Why it matters to me.</b> Before we can ask whether an agent <i>chose</i>, we have to see why it acted. Checkable reasoning lets us do that, in a machine first. <a href="#about">More →</a></p>
 </section>
 
 
@@ -228,10 +236,6 @@
 </section>
 
 
-<section id="why" class="why">
-  <h2>What I'm curious about</h2>
-  <p>ChatGPT was the first time I saw a mathematical function that seemed to think, and building these systems has shown me how simple they are underneath. That leaves me with a question I want to study properly: if a function trained on enough data can do this, are our own choices just <span class="math">P(action | evolution, nature, nurture)</span>? Agents whose every reason can be checked are the one kind of mind we can build, open up, and test, which is why my research starts there.</p>
-</section>
 
 <section id="more">
   <div class="two">
@@ -292,7 +296,7 @@
 </main>
 
 <footer><div class="wrap"><span>© 2026 Reza Shamji 沈虹</span><span><a href="mailto:rezamshamji@gmail.com">rezamshamji@gmail.com</a> · <a href="Reza_Shamji_CV.pdf">CV</a> · <a href="https://scholar.google.com/citations?user=NuUM8vgAAAAJ">Scholar</a> · <a href="https://www.linkedin.com/in/rezashamji/">LinkedIn</a> · <a href="https://github.com/rezashamji">GitHub</a> · <a href="https://x.com/Reza_Shamji">X</a></span></div></footer>
-<script src="assets/js/choice.js?v=5"></script>
-<script src="assets/js/projects.js?v=5"></script>
+<script src="assets/js/choice.js?v=6"></script>
+<script src="assets/js/projects.js?v=6"></script>
 </body>
 </html>
