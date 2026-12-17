@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/img/headshot.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=7">
+<link rel="stylesheet" href="assets/css/site.css?v=8">
 </head>
 <body>
 
@@ -197,12 +197,13 @@
     <div class="when">Sep 2025 – now</div>
     <div>
       <h3>Associate in Biomedical Informatics (AI Research)</h3>
-      <div class="org">Zitnik Lab, Harvard Medical School</div>
+      <div class="org">Zitnik Lab, Harvard Medical School · advised by <a href="https://zitniklab.hms.harvard.edu/bio/">Marinka Zitnik</a></div>
       <ul>
-        <li><b>Lead the Gates Foundation–funded grounded clinical reasoning model:</b> open LLMs (Qwen3; SFT → GRPO) that search 6,000+ clinical guidelines and cite the passage behind every claim. In clinician review, 87% of claims were judged correct and supported.</li>
-        <li><b>Claim-level credit assignment:</b> an RL reward that credits a search agent's claims only when they are verified against evidence and needed for the correct answer.</li>
-        <li>Present to Gates Foundation staff; <b>one of two lab members selected</b> for the invite-only Gates Build-a-thon (Seattle, 2026).</li>
-        <li><b>ToolUniverse:</b> about 9K merged lines; led technical integration discussions with CZI Biohub.</li>
+        <li><b>Grounded clinical reasoning (Gates Foundation, project lead):</b> post-trained open LLMs (Qwen3 8B/4B/1.7B) with <b>SFT on verified frontier-model trajectories followed by GRPO</b> to search a 6,000+ guideline corpus via tool calls and cite a passage ID for every claim. Built a five-verifier reward (decision correctness, claim splitting, retrieval, passage entailment, reasoning sufficiency) and the ClinCite benchmark (1,414 held-out questions, 73K passages). Results: 71.7% decision accuracy (matching GPT-6 Astra closed-book), 86.9% citation support; 87% clinician agreement.</li>
+        <li><b>Claim-level credit assignment for search agents:</b> designing RL rewards that credit only claims that are evidence-verified <i>and</i> necessary for the answer; LLM-as-judge claim scoring (Gemma), placebo-calibrated noise bands, multi-turn search with capped tool calls. Reproduced the Search-R1 baseline within 0.005 exact match on six QA benchmarks; multi-node RL on Harvard's Slurm cluster.</li>
+        <li><b>KG-Router:</b> knowledge-graph-grounded routing over typed tools; 38 per-property classifiers, 4 router architectures, 3 information-access levels on 8,910 questions (HealthBench + AfriMedQA). Implemented GRPO from scratch (no RL library) on DeepMath-103K.</li>
+        <li><b>ToolUniverse</b> (~9K merged lines): hybrid retrieval datastore (SQLite FTS5 + FAISS embeddings, dedup, CLI, Hugging Face sync); 21 tools over FAIR DCAT-AP metadata for ~300 EU health datasets (weekly refresh, link classifier); AlphaFold/UniProt (pLDDT, PDB/mmCIF) and HHS MyHealthFinder tools; ESM-C protein embeddings served as a remote MCP tool.</li>
+        <li>Present to Gates Foundation staff; <b>one of two lab members selected</b> for the invite-only Gates Build-a-thon (Seattle, 2026), where I built ARK+, a clinician-feedback memory layer over a 21.8M-edge biomedical knowledge graph.</li>
       </ul>
     </div>
   </div>
@@ -212,8 +213,10 @@
       <h3>ML Research Engineer Intern, Multimodal AI</h3>
       <div class="org">Kempner Institute, Harvard · advised by <a href="https://yilundu.github.io/">Yilun Du</a> &amp; <a href="https://shamulent.github.io/">Sham Kakade</a></div>
       <ul>
-        <li>Ablations over 50+ VLM configurations: text-aware image tokenizers beat text-blind ones; Mixture-of-Transformers fusion with knowledge-preserving freezing generalizes better.</li>
-        <li><b>Led the VQA benchmarking stack</b> (ChartQA, RealWorldQA, MMT-Bench, MathVista, DocVQA, TextVQA); multi-node FSDP training on H100s.</li>
+        <li><b>VLM design-space study (50+ controlled configurations on a Qwen3 backbone):</b> image tokenizers (CLIP, SigLIP-2, AIMv2, TiTok, VAR), fusion architectures (Joint-Decoder, Cross-Attention, Mixture-of-Transformers), and layer-freezing recipes. Findings: text-aware tokenizers beat text-blind ones; modality-separated MoT fusion with knowledge-preserving freezing improves out-of-domain generalization; cross-modality transfer is limited without aligned representations (image→text stronger than text→image).</li>
+        <li><b>Led the VQA evaluation stack:</b> dataset factories, OCR/table serialization, collate functions, and scorers (numeric relative error, ANLS, MCQ) for ChartQA, RealWorldQA, MMT-Bench, MathVista, DocVQA, TextVQA.</li>
+        <li><b>Transformer infrastructure:</b> configurable query-key normalization (LayerNorm, RMSNorm, custom) to stabilize vision/OCR tokens; Qwen3-8B weight loading and cross-attention fusion with selective freezing; YAML-driven LR scheduler registry (cosine warmup, custom). 12 merged PRs.</li>
+        <li>Multi-node training and evaluation with <b>FSDP/DDP on H100s</b> (Slurm, NCCL, W&amp;B), jobs up to 64 GPUs.</li>
       </ul>
     </div>
   </div>
@@ -236,6 +239,18 @@
 </section>
 
 
+
+<section id="skills">
+  <h2>Technical skills</h2>
+  <div class="skills">
+    <div><b>Post-training &amp; RL</b><span>SFT, GRPO (incl. from scratch), reward design, LLM-as-judge verifiers, distillation, LoRA, 4-bit quantization</span></div>
+    <div><b>Models &amp; architectures</b><span>LLMs (Qwen3), vision-language models, image tokenizers, cross-attention &amp; Mixture-of-Transformers fusion, retrieval-augmented and tool-using agents</span></div>
+    <div><b>Frameworks</b><span>PyTorch, JAX, Hugging Face Transformers/Tokenizers, TorchVision, WebDataset, FAISS, SQLite FTS5, Core ML, MLX</span></div>
+    <div><b>Scale &amp; systems</b><span>DDP, FSDP, DTensor, Slurm, NCCL, multi-node H100/A100 (up to 64 GPUs), Docker, Weights &amp; Biases</span></div>
+    <div><b>Agents &amp; tools</b><span>MCP servers, agent tool ecosystems (ToolUniverse), multi-agent orchestration with Claude Code</span></div>
+    <div><b>Languages</b><span>Python, Swift, C++, Java, OCaml, SQL · English, Mandarin</span></div>
+  </div>
+</section>
 
 <section id="more">
   <div class="two">
