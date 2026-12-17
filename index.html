@@ -26,9 +26,9 @@
   <div class="hook-inner wrap">
     <div class="toprow"><div class="kicker" data-en="Reza Shamji · AI researcher, Harvard Medical School" data-zh="沈虹 · 哈佛医学院 AI 研究员">Reza Shamji · AI researcher, Harvard Medical School</div><div class="lang"><button data-lang="en" class="on">EN</button><button data-lang="zh">中文</button></div></div>
     <h1 class="hook-title" data-en="Is a choice<br>just math?" data-zh="选择，<br>只是数学吗？">Is a choice<br>just math?</h1>
-    <p class="hook-sub" data-en="Physics offers two answers: everything is determined, or everything is random. Neither feels like choosing. I build AI agents whose reasoning we can check, claim by claim, to look for a third." data-zh="物理学给出两种答案：一切都是注定的，或者一切都是随机的。可这两者都不像是在“选择”。我训练推理可以逐条核查的 AI 智能体，去寻找第三种答案。">Physics offers two answers: everything is determined, or everything is random. Neither feels like choosing. I build AI agents whose reasoning we can check, claim by claim, to look for a third.</p>
+    <p class="hook-sub" data-en="A language model is just a function: input in, output out. Yet it seems to think. If that's all it takes, who's to say we aren't one too? Maybe my next move is just P(action | evolution, nature, nurture). I want to find out." data-zh="语言模型只是一个函数：输入进去，输出出来，可它好像会思考。如果这就足够了，谁又能说我们不是这样一个函数？也许我的下一个动作只是 P(行动 | 进化、天性、教养)。我想找到答案。">A language model is just a function: input in, output out. Yet it seems to think. If that's all it takes, who's to say we aren't one too? Maybe my next move is just P(action | evolution, nature, nurture). I want to find out.</p>
     <div class="modes" role="tablist">
-      <button data-mode="determined" data-en="Determined" data-zh="决定论">Determined</button><button data-mode="random" data-en="Random" data-zh="随机">Random</button><button data-mode="intent" data-en="Intent" data-zh="意图">Intent</button>
+      <button data-mode="determined" data-en="Fixed law" data-zh="固定规律">Fixed law</button><button data-mode="random" data-en="Sampled" data-zh="概率采样">Sampled</button><button data-mode="intent" data-en="Goal-directed" data-zh="目标驱动">Goal-directed</button>
     </div>
     <p id="choice-caption" class="caption"></p>
     <a class="scroll-cue" href="#about" data-en="See the work ↓" data-zh="看看我的研究 ↓">See the work ↓</a>
@@ -87,7 +87,17 @@
 <section id="research">
   <h2>Research</h2>
   <p><b>Verifiable reasoning.</b> Language models answer fluently, but in medicine a fluent answer you can't check is worse than none. I train small, open models to search an evidence collection and cite the exact passage behind every claim, so a clinician can verify an answer instead of trusting it. My current focus is the reinforcement-learning reward itself: grounding rewards move accuracy unpredictably, so I'm designing <b>claim-level credit assignment</b> that rewards only the claims that are both verified against evidence <i>and</i> needed for the right answer.</p>
-  <p><b>The question underneath.</b> What I ultimately want to understand is agency: what makes a decision a real choice, one that comes from you rather than from fixed laws or pure chance. AI agents are a new kind of lab for that question. Unlike brains, we can build them, train them, and look inside. Making an agent's reasoning checkable, claim by claim, is a first step toward studying how it actually decides.</p>
+  <p><b>Why it matters to me.</b> Before we can ask whether an agent <i>chose</i>, we have to see why it acted. Checkable reasoning lets us do that, in a machine first. <a href="#why">Read why I care →</a></p>
+</section>
+
+
+<section id="why" class="why">
+  <h2>Why I do this</h2>
+  <p>In 2022, ChatGPT was the first time I saw a mathematical function, input in and output out, that seemed to think like a person. I grew up obsessed with Harry Potter, and this felt like magic, except I was awake. It also worked across every field at once, the kind of impact I had always wanted my own work to have.</p>
+  <p>Now I build these systems and train their reasoning myself, and up close they are surprisingly simple. What we call "reasoning" imitates human thinking, but it isn't the same thing. That leaves me with a question I can't shake: if a function trained on a big enough corpus can do this, who's to say we aren't machines too? Maybe our corpus is evolution. Maybe the movement of my right arm right now is just <span class="math">P(A | B)</span>, where B is evolution, nature, nurture, and my family.</p>
+  <p class="quote">If I can't explain my research to an elementary school student, I don't really understand it.</p>
+  <p>My hero is Richard Feynman, because he explains everything from first principles. Every paper I read, and almost every conversation I have, eventually comes down to the math: plus, minus, times, divide. Physics is that math, tested against reality. So I start with the easiest conscious being I can experiment on, myself, and follow it down to the atom. What moves an atom? As far as we know, it samples from a probability distribution.</p>
+  <p><b>I want to know whether my choices are my own, or just samples.</b> Training AI agents whose every reason can be checked is where I start, because it is the one kind of mind we can build, open up, and test.</p>
 </section>
 
 <section id="publications">

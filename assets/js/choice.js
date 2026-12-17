@@ -10,9 +10,9 @@
   const N = () => Math.min(1400, Math.floor((W * H) / 1100));
 
   const COPY = {
-    determined: ['Determined', 'Every particle follows the same fixed law. Given where it starts, its whole future is already written.'],
-    random: ['Random', 'Now each step is a coin flip. Nothing is written in advance — but nothing is chosen either.'],
-    intent: ['Intent', 'These agents want something. Click anywhere to give them a goal. Is this a choice — or just a third kind of math?'],
+    determined: ['Fixed law', 'Every particle follows one rule. Know where it starts, and you know where it ends.'],
+    random: ['Sampled', 'At the bottom of physics, matter seems to sample from a probability distribution. Unpredictable, but is a coin flip a choice?'],
+    intent: ['Goal-directed', 'These agents pursue a goal. Click anywhere to give them one. Is wanting something enough to make it a choice, or is it just P(action | everything before)?'],
   };
 
   function resize() {
@@ -101,9 +101,9 @@
 // EN / 中文 toggle for the opening section
 (function(){
   const ZH_CAP = {
-    determined:'<b>决定论。</b>每个粒子都遵循同一条固定规律。只要知道起点，它的整个未来就已经写好了。',
-    random:'<b>随机。</b>现在每一步都像掷硬币。没有什么是预先写好的——但也没有什么是被选择的。',
-    intent:'<b>意图。</b>这些智能体有自己想要的东西。点击任意位置，给它们一个目标。这是选择吗？还是只是第三种数学？'
+    determined:'<b>固定规律。</b>每个粒子都遵循同一条规则。知道起点，就知道终点。',
+    random:'<b>概率采样。</b>在物理学的最底层，物质似乎是从概率分布中采样的。无法预测，但掷硬币算是选择吗？',
+    intent:'<b>目标驱动。</b>这些智能体在追求一个目标。点击任意位置，给它们一个目标。“想要”就足以构成选择吗？还是只是 P(行动 | 之前的一切)？'
   };
   let lang='en';
   function apply(){
