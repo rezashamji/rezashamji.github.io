@@ -152,3 +152,8 @@ footer{margin-top:56px;padding:28px 0 48px;border-top:1px solid var(--line);colo
 .why p{font-size:17px;line-height:1.75;max-width:760px}
 .why .math{font-family:ui-monospace,Menlo,monospace;font-size:.92em;background:var(--soft);padding:1px 6px;border-radius:5px;color:var(--ink)}
 .why .quote{margin:18px 0}
+.hook{height:min(74vh,680px);min-height:520px}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;max-width:760px!important}
+.creds span{font-size:13px;color:#e9ebf0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 11px}
+.caption{min-height:0}
+.hook-inner > *{flex-shrink:0}.caption{margin-bottom:4px}
